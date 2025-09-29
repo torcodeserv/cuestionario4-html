@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuestionario HTML</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./CSS/Style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header row">
+            <div class="logo col-md-2">
+                <img src="./IMG/Logo.png" alt="Logo"  style="height: 100px;">
+            </div>
+            <div class="title col-md-10">
+                <h1>📝 Cuestionario de Evaluación</h1>
+                <h3>Capítulo 4: Formato de Texto Básico</h3>
+            </div>
+        </div>-
+
+        <div class="quiz-content" id="quiz">
+            <!-- Campo para nombre del estudiante -->
+            <div class="student-info">
+                <h3>Información del Estudiante</h3>
+                <div class="form-group">
+                    <label for="studentName">Nombre del Estudiante: <span class="required">*</span></label>
+                    <input type="text" id="studentName" class="form-control" required>
+                </div>
+            </div>
+            
+            <!-- Pregunta 1 -->
+            <div class="question">
+                <h3>
+                    <span class="question-number">1</span>
+                    ¿Cuál es la diferencia principal entre &lt;strong&gt; y &lt;b&gt;?
+                </h3>
+                <ul class="options">
+                    <li>
+                        <label>
+                            <input type="radio" name="q1" value="a">
+                            A. &lt;strong&gt; es para negrita y &lt;b&gt; es para cursiva
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q1" value="b">
+                            B. &lt;strong&gt; tiene significado semántico y &lt;b&gt; es solo visual
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q1" value="c">
+                            C. 8 No hay diferencia, son sinónimos
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q1" value="d">
+                            D. &lt;strong&gt; es HTML5 y &lt;b&gt; es HTML4
+                        </label>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Pregunta 2 -->
+            <div class="question">
+                <h3>
+                    <span class="question-number">2</span>
+                    ¿Cuándo es apropiado usar la etiqueta &lt;br&gt;?
+                </h3>
+                <ul class="options">
+                    <li>
+                        <label>
+                            <input type="radio" name="q2" value="a">
+                            A. Para separar parráfos
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q2" value="b">
+                            B. Para agregar espacios entre secciones
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q2" value="c">
+                            C. Para saltos de línea dentro de un mismo párrafo
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q2" value="d">
+                            D. Para crear imágenes
+                        </label>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Pregunta 3 -->
+            <div class="question">
+                <h3>
+                    <span class="question-number">3</span>
+                    ¿Qué etiqueta usarías para resaltar términos de búsqueda?
+                </h3>
+                <ul class="options">
+                    <li>
+                        <label>
+                            <input type="radio" name="q3" value="a">
+                            A. &lt;strong&gt;
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q3" value="b">
+                            B. &lt;em&gt;
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q3" value="c">
+                            C. &lt;mark&gt;
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q3" value="d">
+                            D. &lt;highlight&gt;
+                        </label>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Pregunta 4 -->
+            <div class="question">
+                <h3>
+                    <span class="question-number">4</span>
+                    ¿Cuál es el uso correcto de &lt;small&gt;?
+                </h3>
+                <ul class="options">
+                    <li>
+                        <label>
+                            <input type="radio" name="q4" value="a">
+                            A. Para haer todo el texto más pequeño
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q4" value="b">
+                            B. Para información secundaria como derechos de autor
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q4" value="c">
+                            C. Para títulos pequeños
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q4" value="d">
+                            D. Para crear subtítulos
+                        </label>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Pregunta 5 -->
+            <div class="question">
+                <h3>
+                    <span class="question-number">5</span>
+                    ¿Qué representa la etiqueta &lt;del&gt;?
+                </h3>
+                <ul class="options">
+                    <li>
+                        <label>
+                            <input type="radio" name="q5" value="a">
+                            A. Texto eliminado o tachado
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q5" value="b">
+                            B. Texto subrayado
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q5" value="c">
+                            C. Texto importante
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q5" value="d">
+                            D. Texto en cursiva
+                        </label>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="buttons">
+                <button type="button" class="btn btn-primary" onclick="gradeQuiz()">
+                    🎯 Calificar Cuestionario
+                </button>
+            </div>
+        </div>
+
+        <div class="results" id="results">
+            <h2>📊 Resultados del Cuestionario</h2>
+            <div class="score" id="score"></div>
+            <div class="grade-info" id="gradeInfo"></div>
+            <div class="buttons">
+                <button type="button" class="btn btn-secondary" onclick="downloadResults()">
+                    Descargar Resultados (PDF)
+                </button>
+                <button type="button" class="btn btn-primary" onclick="restartQuiz()">
+                    🔄 Reiniciar Cuestionario
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="./JS/JavaScript.js"></script>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</body>
+</html>
